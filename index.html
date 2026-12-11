@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1012">
+  <meta name="description" content="Car Wars Battle Arena VR is an upcoming first-person car combat game for Meta Quest. Steer through the arena and activate power-ups from your dashboard.">
+  <meta property="og:title" content="Car Wars Battle Arena VR">
+  <meta property="og:description" content="One hand on the wheel. One hand on the fireball button. Coming soon to Meta Quest.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://munirbasra65-droid.github.io/car-wars-battle-arena-vr-site/assets/cockpit-wide.jpg">
+  <title>Car Wars Battle Arena VR | Coming Soon</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="./"><span class="cross" aria-hidden="true"></span> Car Wars</a>
+      <div class="nav-links"><a href="#power-ups">Power-ups</a><a href="support.html">Support</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-art">
+        <source media="(max-width: 700px)" srcset="assets/cockpit-portrait.jpg">
+        <img src="assets/cockpit-wide.jpg" alt="" fetchpriority="high" width="1800" height="960">
+      </picture>
+      <div class="wrap hero-content">
+        <p class="release"><span></span> Coming soon to Meta Quest</p>
+        <h1 id="hero-title"><img src="assets/wordmark.png" alt="Car Wars Battle Arena VR" width="1000" height="325"></h1>
+        <p>One hand on the wheel.<br>One hand on the fireball button.</p>
+        <a class="button" href="#power-ups">Explore the power-ups</a>
+      </div>
+      <p class="art-credit">Concept artwork</p>
+    </section>
+
+    <section class="wrap introduction" aria-labelledby="intro-title">
+      <div><p class="section-label">Inside the cockpit</p><h2 id="intro-title">The dashboard is part of the fight.</h2></div>
+      <p>Dodge rival cars and collect power-ups in a first-person VR combat arena. When a rival comes into view, lock on through the windshield and reach for a physical button on your dashboard.</p>
+    </section>
+
+    <section class="powerups" id="power-ups" aria-labelledby="power-title">
+      <div class="wrap power-grid">
+        <div class="power-copy">
+          <p class="section-label">Pickups</p>
+          <h2 id="power-title">Three ways to fight.</h2>
+          <p>Try the dashboard controls below.</p>
+          <div class="controls" aria-label="Power-up preview">
+            <button type="button" class="pickup shield" aria-pressed="false" data-pickup="shield"><span aria-hidden="true">⛨</span>Shield</button>
+            <button type="button" class="pickup fireball" aria-pressed="true" data-pickup="fireball"><span aria-hidden="true">☄</span>Fireball</button>
+            <button type="button" class="pickup lightning" aria-pressed="false" data-pickup="lightning"><span aria-hidden="true">ϟ</span>Lightning</button>
+          </div>
+          <div class="readout" data-active="fireball" aria-live="polite">
+            <h3 id="pickup-title">Fireball</h3>
+            <p id="pickup-description">Lock onto a rival, then press the orange button to send a fireball across the arena.</p>
+          </div>
+        </div>
+        <figure class="cockpit-card">
+          <img src="assets/cockpit-square.jpg" alt="A VR driver steers with the left hand and presses an orange fireball button with the right. Two cars battle ahead." width="850" height="850" loading="lazy">
+          <figcaption>Concept artwork</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap launch" id="launch" aria-labelledby="launch-title">
+      <div><p class="section-label">Meta Quest</p><h2 id="launch-title">Coming soon.</h2><p>Release timing and the store listing will be posted here when available.</p></div>
+      <a class="button line" href="support.html">Visit game support</a>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>Car Wars Battle Arena VR</span><div><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></div></div></footer>
+  <script src="site.js" defer></script>
+</body>
+</html>
